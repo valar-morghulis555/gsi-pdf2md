@@ -1,0 +1,19 @@
+fastapi==0.109.0
+uvicorn[standard]==0.27.0
+python-multipart==0.0.6
+aiofiles==23.2.1
+pydantic==2.5.3
+pydantic-settings==2.1.0
+
+# PDF转换库
+pymupdf==1.23.8
+pdfplumber==0.10.3
+pypdf==3.17.4
+markdown2==2.4.12
+
+# 可选的高级转换器（需要额外依赖）
+# marker-pdf==0.2.0  # 需要torch等大型依赖
+
+# 工具库
+python-dotenv==1.0.0
+pillow==10.2.0
